@@ -1,0 +1,41 @@
+{
+  "properties": [
+    {
+      "id": "prop_1772304831734",
+      "status": "new",
+      "createdAt": "2026-02-28T18:53:51.734Z",
+      "updatedAt": "2026-02-28T18:53:51.734Z",
+      "address": "大阪市中央區難波",
+      "type": "apartment",
+      "price": 3500
+    },
+    {
+      "id": "prop_1772304837048",
+      "status": "new",
+      "createdAt": "2026-02-28T18:53:57.048Z",
+      "updatedAt": "2026-02-28T18:53:57.049Z",
+      "address": "台北市信義區吳興街",
+      "type": "house",
+      "price": 1880
+    },
+    {
+      "id": "prop_1772304847621",
+      "status": "new",
+      "createdAt": "2026-02-28T18:54:07.621Z",
+      "updatedAt": "2026-02-28T18:54:07.622Z",
+      "address": "大阪市天王寺區",
+      "type": "condo",
+      "price": 2800
+    },
+    {
+      "id": "prop_1772304847665",
+      "status": "new",
+      "createdAt": "2026-02-28T18:54:07.665Z",
+      "updatedAt": "2026-02-28T18:54:07.666Z",
+      "address": "台北市大安區",
+      "type": "apartment",
+      "price": 2200
+    }
+  ],
+  "lastUpdated": "2026-02-28T18:54:07.666Z"
+}
